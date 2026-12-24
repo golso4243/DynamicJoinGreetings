@@ -1,6 +1,8 @@
 package com.swornhero.dynamicjoingreetings.config;
 
 import com.google.gson.Gson;
+import com.swornhero.dynamicjoingreetings.theme.MessageMode;
+import com.swornhero.dynamicjoingreetings.theme.ThemeMode;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -22,6 +24,7 @@ public final class DynamicJoinGreetingsConfig {
     public SelectionSettings selection;
     public MessagePool firstJoin;
     public MessagePool returningJoin;
+    public ThemesSettings themes;
 
     public static DynamicJoinGreetingsConfig createDefault() {
         try (InputStream stream = DynamicJoinGreetingsConfig.class
@@ -98,5 +101,17 @@ public final class DynamicJoinGreetingsConfig {
             this.weight = weight;
             this.lines = new ArrayList<>(lines);
         }
+    }
+
+    public static final class ThemesSettings {
+        public ThemeMode mode;
+        public String timezone;
+        public String manualTheme;
+        public boolean seasonsEnabled;
+        public boolean holidaysEnabled;
+        public boolean customEventsEnabled;
+        public boolean fallbackToDefault;
+        public MessageMode messageMode;
+        public double themedMessageChance;
     }
 }

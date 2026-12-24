@@ -1,0 +1,259 @@
+{
+  "id": "autumn",
+  "displayName": "Autumn",
+  "enabled": true,
+  "category": "SEASON",
+  "priority": 10,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "09-01",
+    "end": "11-30"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.35,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "autumn_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>There's room for one more cabin in these woods.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome to {server}, {player}!</bold></gold>",
+          "<gray>Pick a pumpkin and a plot to call your own.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player}, welcome to {server}!</bold></gold>",
+          "<gray>Start with a warm fire and a sturdy little door.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>The harvest table has a seat for you.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome aboard, {player}!</bold></gold>",
+          "<gray>Follow the lanterns and find your place among the trees.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "autumn_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>The pumpkin patch is getting ambitious.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome back, {player}!</bold></gold>",
+          "<gray>A stack of hay bales makes any barn look intentional.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold>Cozy cabin season is officially underway.</gold>"
+        ]
+      },
+      {
+        "id": "autumn_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player} is back on {server}!</bold></gold>",
+          "<gray>The fields are golden. The farmer is busy.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>Time to find out how many pies one inventory can hold.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>The scarecrow wants hazard pay.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome back, {player}!</bold></gold>",
+          "<gray>A little moss on the chimney adds character.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<gold>The best fall colors come in copper.</gold>"
+        ]
+      },
+      {
+        "id": "autumn_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player} is back on {server}!</bold></gold>",
+          "<gray>You've got leaves in your hood again.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>Someone carved a pumpkin in your likeness. Uncanny.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>The potatoes are ready for their baked era.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome back, {player}!</bold></gold>",
+          "<gray>A campfire and a spruce bench go a long way.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<gold>Soup weather has arrived. Bring a bowl.</gold>"
+        ]
+      },
+      {
+        "id": "autumn_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player} is back on {server}!</bold></gold>",
+          "<gray>The foxes are taking inventory of the berry bushes.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>Oak logs by the door make a nice welcome home.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>A red mushroom would look good beside that path.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome back, {player}!</bold></gold>",
+          "<gray>Today's forecast calls for a light drizzle of falling gravel.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<gold>The barn loft is prime nap territory.</gold>"
+        ]
+      },
+      {
+        "id": "autumn_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player} is back on {server}!</bold></gold>",
+          "<gray>A lantern in every window? Absolutely.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>Your farm could feed a village. Or one very busy miner.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>The apples are hiding in the oak leaves.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome back, {player}!</bold></gold>",
+          "<gray>A winding path through the woods beats a straight tunnel today.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<gold>Time to swap those beach towels for orange banners.</gold>"
+        ]
+      },
+      {
+        "id": "autumn_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player} is back on {server}!</bold></gold>",
+          "<gray>There's a suspicious rustle in the wheat.</gray>"
+        ]
+      },
+      {
+        "id": "autumn_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy fall, {player}!</bold></gold>",
+          "<gray>Harvest first, admire the sunset second.</gray>"
+        ]
+      }
+    ]
+  }
+}

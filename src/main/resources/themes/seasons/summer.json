@@ -1,0 +1,259 @@
+{
+  "id": "summer",
+  "displayName": "Summer",
+  "enabled": true,
+  "category": "SEASON",
+  "priority": 10,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "06-01",
+    "end": "08-31"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.35,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "summer_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>Find a beach, punch a tree, and settle in.</gray>"
+        ]
+      },
+      {
+        "id": "summer_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome to {server}, {player}!</bold></yellow>",
+          "<gray>Your first sunset here is best enjoyed from a boat.</gray>"
+        ]
+      },
+      {
+        "id": "summer_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player}, welcome to {server}!</bold></yellow>",
+          "<gray>We saved you a spot by the water. Bring your own dock.</gray>"
+        ]
+      },
+      {
+        "id": "summer_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>Grab a melon slice and make yourself at home.</gray>"
+        ]
+      },
+      {
+        "id": "summer_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome aboard, {player}!</bold></yellow>",
+          "<gray>Your island adventure starts wherever you put the first plank.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "summer_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The sun's out and so are the dolphins.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome back, {player}!</bold></yellow>",
+          "<gray>Today's build challenge: a diving board with water underneath.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<yellow>Your beach chair is ready. It's a stair block.</yellow>"
+        ]
+      },
+      {
+        "id": "summer_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player} is back on {server}!</bold></yellow>",
+          "<gray>Somebody put a torch on the sandcastle. Luxury.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The ocean looks peaceful from here. The drowned disagree.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>Ice in the Nether was a bold picnic choice.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome back, {player}!</bold></yellow>",
+          "<gray>Time to see where that river actually goes.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<yellow>A shade tree counts as outdoor furniture.</yellow>"
+        ]
+      },
+      {
+        "id": "summer_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player} is back on {server}!</bold></yellow>",
+          "<gray>Your boat is double-parked at the marina.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The turtles have reserved this stretch of beach.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>Perfect weather for spending six hours underground.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome back, {player}!</bold></yellow>",
+          "<gray>A slice of melon fixes almost everything.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<yellow>The lifeguard is a chicken. Swim accordingly.</yellow>"
+        ]
+      },
+      {
+        "id": "summer_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player} is back on {server}!</bold></yellow>",
+          "<gray>Your fishing rod has a date with an old boot.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>Summer road trip? Pack a spare boat.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The desert has plenty of sun and very little else.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome back, {player}!</bold></yellow>",
+          "<gray>That lighthouse won't build itself.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<yellow>The best pool has an axolotl at the deep end.</yellow>"
+        ]
+      },
+      {
+        "id": "summer_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player} is back on {server}!</bold></yellow>",
+          "<gray>Sand in your boots again? Blame the pyramid.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The campfire's lit. Who brought the cod?</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>One bucket turns a mountaintop into a water slide.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome back, {player}!</bold></yellow>",
+          "<gray>The tide brought in a very suspicious trident.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<yellow>The ice road is technically a summer sport.</yellow>"
+        ]
+      },
+      {
+        "id": "summer_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player} is back on {server}!</bold></yellow>",
+          "<gray>Today's sunscreen is a solid roof.</gray>"
+        ]
+      },
+      {
+        "id": "summer_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Summer is here, {player}!</bold></yellow>",
+          "<gray>The sunset looks even better from the end of a long pier.</gray>"
+        ]
+      }
+    ]
+  }
+}

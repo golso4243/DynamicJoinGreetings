@@ -1,0 +1,222 @@
+{
+  "id": "easter",
+  "displayName": "Easter",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "WESTERN_EASTER"
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "easter_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The egg hunt has a brand-new challenger.</gray>"
+        ]
+      },
+      {
+        "id": "easter_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome to {server}, {player}!</bold></yellow>",
+          "<gray>A little rabbit told us you were coming.</gray>"
+        ]
+      },
+      {
+        "id": "easter_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>{player}, welcome to {server}!</bold></yellow>",
+          "<gray>Your first basket comes with room for treasure.</gray>"
+        ]
+      },
+      {
+        "id": "easter_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Pick a flower and hop right in.</gray>"
+        ]
+      },
+      {
+        "id": "easter_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Welcome aboard, {player}!</bold></yellow>",
+          "<gray>A spring surprise awaits our newest explorer.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "easter_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The chickens deny all involvement in the egg hunt.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>A rabbit just vanished behind the carrot farm.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Easter on {server}!</bold></yellow>",
+          "<gray>Check under the stairs. That's where I'd hide one.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Today's eggs are best carried gently.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The pastel wool aisle is looking a little empty.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Someone hid an egg in a hopper. It's gone now.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Easter on {server}!</bold></yellow>",
+          "<gray>A basket full of carrots makes a powerful bargaining chip.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The bunny took the scenic route through the village.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>An egg on the roof? Impressive arm.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The flower garden has a new long-eared tenant.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Easter on {server}!</bold></yellow>",
+          "<gray>One of those painted eggs just hatched.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Your search party consists of three hungry foxes.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The best hiding spots are always in plain sight.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>There's a trail of carrots leading to the barn.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Easter on {server}!</bold></yellow>",
+          "<gray>The chicken coop has been working overtime.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>A golden carrot is a perfectly respectable holiday treat.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>The rabbit jumped the fence. Again.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Nobody said the egg hunt stopped at sea level.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Easter on {server}!</bold></yellow>",
+          "<gray>A little yellow chick has joined the festivities.</gray>"
+        ]
+      },
+      {
+        "id": "easter_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<yellow><bold>Happy Easter, {player}!</bold></yellow>",
+          "<gray>Save a piece of carrot cake for the late arrivals.</gray>"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "id": "winter",
+  "displayName": "Winter",
+  "enabled": true,
+  "category": "SEASON",
+  "priority": 10,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "12-01",
+    "end": "02-29"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.35,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "winter_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Come warm up by the furnace and meet the crew.</gray>"
+        ]
+      },
+      {
+        "id": "winter_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome to {server}, {player}!</bold></aqua>",
+          "<gray>Your first footprints belong in fresh snow.</gray>"
+        ]
+      },
+      {
+        "id": "winter_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player}, welcome to {server}!</bold></aqua>",
+          "<gray>Find a hill and carve out a cozy little hideaway.</gray>"
+        ]
+      },
+      {
+        "id": "winter_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>We've saved you a seat by the hearth.</gray>"
+        ]
+      },
+      {
+        "id": "winter_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome aboard, {player}!</bold></aqua>",
+          "<gray>Start with a spruce log and a dream of central heating.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "winter_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Your furnace missed you. It's giving you the cold shoulder.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome back, {player}!</bold></aqua>",
+          "<gray>Fresh powder ahead. How are those leather boots?</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<aqua>The snow golem is winning the snowball fight.</aqua>"
+        ]
+      },
+      {
+        "id": "winter_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player} is back on {server}!</bold></aqua>",
+          "<gray>A stack of coal suddenly feels like treasure.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Your pond has become a racetrack.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>The mountains are wearing their best white hats.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome back, {player}!</bold></aqua>",
+          "<gray>Perfect evening for a fireside inventory sort.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<aqua>There's a polar bear outside. Let it have the fish.</aqua>"
+        ]
+      },
+      {
+        "id": "winter_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player} is back on {server}!</bold></aqua>",
+          "<gray>The chimney looks great from across the frozen lake.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Your bed could use another quilt. Or three.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Winter travel tip: boats make excellent sleds on ice.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome back, {player}!</bold></aqua>",
+          "<gray>The fox curled up before you got back.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<aqua>A hot potato sounds pretty good right now.</aqua>"
+        ]
+      },
+      {
+        "id": "winter_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player} is back on {server}!</bold></aqua>",
+          "<gray>The igloo has a basement. We have questions.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>That snowbank looks a lot like a front door.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>The strays have been practicing their aim.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome back, {player}!</bold></aqua>",
+          "<gray>A snowy roof hides a multitude of building decisions.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<aqua>Your campfire is doing important work today.</aqua>"
+        ]
+      },
+      {
+        "id": "winter_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player} is back on {server}!</bold></aqua>",
+          "<gray>Two snow blocks and a pumpkin make a fine neighbor.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>Remember when the path was visible?</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>The spruce forest is quiet enough to hear a pin drop.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome back, {player}!</bold></aqua>",
+          "<gray>The lake froze. The squid looks confused.</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<aqua>A mug of cocoa would complete this cabin.</aqua>"
+        ]
+      },
+      {
+        "id": "winter_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player} is back on {server}!</bold></aqua>",
+          "<gray>Who's up for a snow fort with a secret entrance?</gray>"
+        ]
+      },
+      {
+        "id": "winter_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Warm winter wishes, {player}!</bold></aqua>",
+          "<gray>The weather outside is frightful. The furnace is delightful.</gray>"
+        ]
+      }
+    ]
+  }
+}

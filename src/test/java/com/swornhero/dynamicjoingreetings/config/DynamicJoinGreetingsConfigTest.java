@@ -12,8 +12,11 @@ class DynamicJoinGreetingsConfigTest {
         DynamicJoinGreetingsConfig config =
                 DynamicJoinGreetingsConfig.createDefault();
 
+        assertEquals(2, config.configVersion);
         assertEquals(10, config.firstJoin.messages.size());
         assertEquals(50, config.returningJoin.messages.size());
+        assertEquals("AUTO", config.themes.mode.name());
+        assertEquals("America/Chicago", config.themes.timezone);
     }
 
     @Test

@@ -1,0 +1,224 @@
+{
+  "id": "christmas_day",
+  "displayName": "Christmas Day",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 12,
+    "day": 25
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_day_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>What a wonderful day to begin your adventure here.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Welcome to {server}, {player}!</bold></red>",
+          "<gray>We got a new neighbor for Christmas!</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>{player}, welcome to {server}!</bold></red>",
+          "<gray>There's a gift under the tree called a fresh start.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The warmest holiday welcome to our newest builder.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Welcome aboard, {player}!</bold></red>",
+          "<gray>Make yourself at home. We're glad you're here today.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_day_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>May your chests be full and your creepers far away.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Santa checked your inventory. He's concerned about the amount of TNT.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Your villager trading hall raised a few questions at the North Pole.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Take a look under the tree. Someone might have remembered you.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Today the best loot is good company.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The cat unwrapped everything before breakfast.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>A whole stack of coal? Think of the smelting possibilities.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The sleigh left tracks right across the wheat field.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>A very merry day to you and the people you love.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The first gift was a pickaxe. The second was a day off mining.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Your wolf looks delighted with that new collar.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>A little snow, a warm fire, and friends in chat. Perfect.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The elves finally got the redstone train running.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Someone wrapped a shulker inside a shulker-shaped box.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Save the ribbon. It matches the barn.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>The holiday feast starts with dessert this year.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Your stocking held exactly one enchanted book. Please be Mending.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Even the grumpiest villager deserves a present today.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Thanks for making this world a brighter place all year.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_day_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<red><bold>Merry Christmas, {player}!</bold></red>",
+          "<gray>Here's to a quiet moment by the tree before the next adventure.</gray>"
+        ]
+      }
+    ]
+  }
+}

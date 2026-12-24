@@ -1,0 +1,259 @@
+{
+  "id": "christmas_season",
+  "displayName": "Christmas Season",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 50,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "12-01",
+    "end": "12-23"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.7,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_season_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>Help us hang the first lantern on your street.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome to {server}, {player}!</bold></green>",
+          "<gray>There's a stocking here with your name on it.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player}, welcome to {server}!</bold></green>",
+          "<gray>Your first holiday build could start with a single spruce sapling.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>Grab some cocoa and join the festivities.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome aboard, {player}!</bold></green>",
+          "<gray>We've got room under the tree for one more name.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_season_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The tree needs a star. How attached are you to that beacon?</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>Someone wrapped the crafting table again.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<green>Red wool is in high demand this month.</green>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>The village is starting to look like a snow globe.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>Your roof has been approved for sleigh traffic.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The gift shop is accepting diamonds and sincere compliments.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>A little glowstone makes a lovely string of lights.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<green>The stockings are hung by the blast furnace. Risky.</green>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>One more spruce tree should do it. Maybe two.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>Cookies are disappearing at an alarming rate.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The elves are asking for a better sorting system.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>The snow golem volunteered to guard the presents.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<green>A tiny wreath would look good on that door.</green>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>The gift list is longer than the rail line.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>Your holiday sweater could use more redstone.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>A cozy fireplace is worth the trip to the brickworks.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>Someone put a bow on the iron farm.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<green>The carolers are here. It's three goats.</green>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>A single chest is a gift. A double chest is a commitment.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The gingerbread house could use a stronger foundation.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The fastest way to spread cheer is by powered rail.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>A little gift on a neighbor's doorstep goes a long way.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<green>There's still time to finish that giant candy cane.</green>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>The tree lighting crew has requested fewer levers.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_season_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy holidays, {player}!</bold></green>",
+          "<gray>The workshop smells like spruce and freshly baked bread.</gray>"
+        ]
+      }
+    ]
+  }
+}

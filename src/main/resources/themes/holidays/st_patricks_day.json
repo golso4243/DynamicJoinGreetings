@@ -1,0 +1,224 @@
+{
+  "id": "st_patricks_day",
+  "displayName": "St. Patrick's Day",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 3,
+    "day": 17
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "st_patricks_day_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>May your first tunnel lead straight to treasure.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome to {server}, {player}!</bold></green>",
+          "<gray>A lucky little corner of the world awaits you.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player}, welcome to {server}!</bold></green>",
+          "<gray>We saved you a green banner for the big day.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>May your first night end with a pocket full of emeralds.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome aboard, {player}!</bold></green>",
+          "<gray>Follow the rainbow and see where you settle.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "st_patricks_day_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>Your lucky pickaxe is calling.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>There's gold at the end of the rainbow. Bring an iron pick.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>St. Patrick's Day on {server}!</bold></green>",
+          "<gray>Green armor today? Excellent choice.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>The creepers came dressed for the occasion.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>A meadow full of clover and one very determined sheep.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>May your next ore vein be twice as big as it looks.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>St. Patrick's Day on {server}!</bold></green>",
+          "<gray>The village is celebrating in emeralds.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>A pot of gold would look great beside that cauldron.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>Today's lucky block is moss.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>The slimes have arrived for the parade.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>St. Patrick's Day on {server}!</bold></green>",
+          "<gray>May your boots land squarely in the water.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>Even the zombies remembered to wear green.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>A rainbow bridge sounds like a fine community project.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>The luck of the sea is on your side. Try a cast.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>St. Patrick's Day on {server}!</bold></green>",
+          "<gray>Somewhere a piglin just heard the word gold.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>A little green dye goes a long way.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>The tavern has baked potatoes on the house.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>May your next chest contain exactly what you need.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>St. Patrick's Day on {server}!</bold></green>",
+          "<gray>Good luck getting that parrot off your shoulder.</gray>"
+        ]
+      },
+      {
+        "id": "st_patricks_day_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy St. Patrick's Day, {player}!</bold></green>",
+          "<gray>Your four-leaf clover looks suspiciously like a fern.</gray>"
+        ]
+      }
+    ]
+  }
+}

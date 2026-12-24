@@ -2,9 +2,12 @@ package com.swornhero.dynamicjoingreetings.greeting;
 
 import com.swornhero.dynamicjoingreetings.config.ConfigManager;
 import com.swornhero.dynamicjoingreetings.config.DynamicJoinGreetingsConfig;
+import com.swornhero.dynamicjoingreetings.config.RuntimeSnapshot;
 import com.swornhero.dynamicjoingreetings.message.MessageRenderer;
 import com.swornhero.dynamicjoingreetings.message.MessageSelector;
+import com.swornhero.dynamicjoingreetings.message.RenderContext;
 import com.swornhero.dynamicjoingreetings.player.PlayerHistoryService;
+import com.swornhero.dynamicjoingreetings.theme.NextThemeChange;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
@@ -14,6 +17,7 @@ import net.minecraft.server.level.ServerPlayer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -48,6 +52,12 @@ public final class GreetingService {
                 }
         );
 
+        ServerPlayConnectionEvents.DISCONNECT.register(
+                (handler, server) -> PENDING_GREETINGS.removeIf(greeting ->
+                        greeting.playerId.equals(handler.player.getUUID())
+                )
+        );
+
         ServerTickEvents.END_SERVER_TICK.register(
                 GreetingService::processPendingGreetings
         );
@@ -55,6 +65,7 @@ public final class GreetingService {
         ServerLifecycleEvents.SERVER_STOPPED.register(server -> {
             PENDING_GREETINGS.clear();
             MessageSelector.clear();
+            GreetingRuntime.resolver().nextThemeCalculator().invalidate();
         });
     }
 
@@ -77,9 +88,10 @@ public final class GreetingService {
             boolean firstJoin,
             boolean simulation
     ) {
-        DynamicJoinGreetingsConfig config = ConfigManager.get();
+        RuntimeSnapshot snapshot = ConfigManager.snapshot();
+        DynamicJoinGreetingsConfig config = snapshot.config;
 
-        if (!config.enabled) {
+        if (!snapshot.greetingsActive || !config.enabled) {
             return false;
         }
 
@@ -148,63 +160,49 @@ public final class GreetingService {
             return;
         }
 
-        DynamicJoinGreetingsConfig config = ConfigManager.get();
-
-        if (!config.enabled) {
-            return;
-        }
-
-        DynamicJoinGreetingsConfig.MessagePool pool =
-                firstJoin
-                        ? config.firstJoin
-                        : config.returningJoin;
-
-        if (!pool.enabled || pool.messages.isEmpty()) {
-            return;
-        }
-
-        DynamicJoinGreetingsConfig.MessageEntry message =
-                MessageSelector.select(
-                        simulation
-                                ? firstJoin
-                                        ? "simulation:firstJoin"
-                                        : "simulation:returningJoin"
-                                : firstJoin
-                                        ? "firstJoin"
-                                        : "returningJoin",
-                        pool,
-                        config.selection,
-                        playerId
-                );
-
-        if (message == null) {
-            return;
-        }
-
-        String playerName =
-                joiningPlayer.getName().getString();
-
-        for (String line : message.lines) {
-            Component rendered = MessageRenderer.render(
-                    line,
-                    playerName,
-                    config.serverName
-            );
-
-            deliver(
-                    server,
-                    joiningPlayer,
-                    pool.audience,
-                    rendered
-            );
-        }
-
-        LOGGER.info(
-                "{} greeting '{}' to {}",
-                simulation ? "Simulated" : "Sent",
-                message.id,
-                playerName
+        RuntimeSnapshot snapshot = ConfigManager.snapshot();
+        Instant instant = GreetingRuntime.resolver().clock().instant();
+        GreetingSelection selection = GreetingRuntime.resolver().select(
+                snapshot,
+                firstJoin,
+                playerId,
+                simulation ? "simulation" : "live",
+                true,
+                instant
         );
+
+        if (selection.suppressed || selection.messages.isEmpty()) {
+            return;
+        }
+
+        NextThemeChange nextChange =
+                GreetingRuntime.resolver().nextChange(snapshot);
+        RenderContext context = RenderContexts.create(
+                snapshot,
+                selection.themeResolution,
+                nextChange,
+                instant,
+                joiningPlayer.getName().getString()
+        );
+
+        for (DynamicJoinGreetingsConfig.MessageEntry message : selection.messages) {
+            for (String line : message.lines) {
+                Component rendered = MessageRenderer.render(line, context);
+                deliver(
+                        server,
+                        joiningPlayer,
+                        selection.audience,
+                        rendered
+                );
+            }
+
+            LOGGER.info(
+                    "{} greeting '{}' to {}",
+                    simulation ? "Simulated" : "Sent",
+                    message.id,
+                    joiningPlayer.getName().getString()
+            );
+        }
     }
 
     private static void deliver(

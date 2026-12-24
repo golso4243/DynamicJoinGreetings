@@ -1,0 +1,224 @@
+{
+  "id": "christmas_eve",
+  "displayName": "Christmas Eve",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 12,
+    "day": 24
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_eve_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>You made it just in time to hang a stocking.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome to {server}, {player}!</bold></green>",
+          "<gray>Come in out of the snow. It's your first Christmas Eve here.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player}, welcome to {server}!</bold></green>",
+          "<gray>The sleigh brought us a brand-new neighbor.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>There's a place by the fire for you tonight.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome aboard, {player}!</bold></green>",
+          "<gray>Your first task is picking a spot for the cookies.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "christmas_eve_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>One more sleep until Christmas.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Did you leave room for the sleigh on the roof?</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Christmas Eve on {server}!</bold></green>",
+          "<gray>The last present is wrapped. Nobody touch the lever.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>The chimney inspection team has concerns about the lava.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>We heard bells above the spruce forest.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Your stocking is making a suspicious ticking sound.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Christmas Eve on {server}!</bold></green>",
+          "<gray>The reindeer are asking for golden carrots.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Someone put the cookies in a trapped chest.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>The village is quiet. Even the anvils have stopped.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Tonight's a good night to leave a surprise for a friend.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Christmas Eve on {server}!</bold></green>",
+          "<gray>The sleigh tracker is just a guy on a tower with a spyglass.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Santa's checking the list. Quick, return that borrowed beacon.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>The last lantern on the tree is finally lit.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>If you hear footsteps on the roof, let them finish.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Christmas Eve on {server}!</bold></green>",
+          "<gray>The elves have switched to express minecart delivery.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Please keep the landing strip clear of snow golems.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>The workshop lights are still on. Almost there.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>A book and quill make a fine last-minute gift.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Christmas Eve on {server}!</bold></green>",
+          "<gray>The presents can wait until morning. Yes, even that one.</gray>"
+        ]
+      },
+      {
+        "id": "christmas_eve_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Merry Christmas Eve, {player}!</bold></green>",
+          "<gray>Wishing you a peaceful night wherever you call home.</gray>"
+        ]
+      }
+    ]
+  }
+}

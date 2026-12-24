@@ -1,0 +1,224 @@
+{
+  "id": "new_years_eve",
+  "displayName": "New Year's Eve",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 12,
+    "day": 31
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "new_years_eve_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>One last new face before the year ends!</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Welcome to {server}, {player}!</bold></light_purple>",
+          "<gray>You made it in time for the countdown.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>{player}, welcome to {server}!</bold></light_purple>",
+          "<gray>Start your first build tonight and finish it next year.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>We've saved a spot for you beneath the fireworks.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Welcome aboard, {player}!</bold></light_purple>",
+          "<gray>Your adventure begins on the last page of the calendar.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "new_years_eve_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The countdown clock is only three repeaters behind.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>Last chance to finish that roof this year.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>New Year's Eve on {server}!</bold></light_purple>",
+          "<gray>The fireworks are ready. Who has the flint and steel?</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>One last mining trip before midnight?</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The clock tower has an audience for once.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>Write down your coordinates before the party starts.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>New Year's Eve on {server}!</bold></light_purple>",
+          "<gray>Tonight we celebrate every block placed this year.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The final sunset deserves a good lookout spot.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>New Year's resolution draft: fewer chests named Stuff.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The last diamond of the year is still out there.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>New Year's Eve on {server}!</bold></light_purple>",
+          "<gray>Save one rocket for the stroke of midnight.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The village bell ringer is warming up.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>One final lap around the old base sounds about right.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>Time for a group photo on the steps.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>New Year's Eve on {server}!</bold></light_purple>",
+          "<gray>The year's ending. Your chunk loader has other plans.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>The jukebox is ready for one last record.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>Your unfinished projects have requested an extension.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>A toast to the friends who kept the lights on.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>New Year's Eve on {server}!</bold></light_purple>",
+          "<gray>Someone wired the countdown backwards. Happy ten!</gray>"
+        ]
+      },
+      {
+        "id": "new_years_eve_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy New Year's Eve, {player}!</bold></light_purple>",
+          "<gray>See you next year. Possibly in a few seconds.</gray>"
+        ]
+      }
+    ]
+  }
+}

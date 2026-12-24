@@ -4,13 +4,21 @@ import eu.pb4.placeholders.api.ParserContext;
 import eu.pb4.placeholders.api.parsers.NodeParser;
 import net.minecraft.network.chat.Component;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.Objects;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 public final class MessageRenderer {
     private static final NodeParser MESSAGE_PARSER =
             NodeParser.builder()
                     .simplifiedTextFormat()
                     .build();
+
+    private static final Pattern PLACEHOLDER_PATTERN = Pattern.compile(
+            "\\{(player|server|theme|season|year|month|day|date|next_theme|days_until_next_theme)\\}"
+    );
 
     private MessageRenderer() {
     }
@@ -20,15 +28,14 @@ public final class MessageRenderer {
             String playerName,
             String serverName
     ) {
-        Objects.requireNonNull(template, "template");
-        Objects.requireNonNull(playerName, "playerName");
-        Objects.requireNonNull(serverName, "serverName");
+        return render(template, RenderContext.simple(playerName, serverName));
+    }
 
-        String preparedTemplate = prepareTemplate(
-                template,
-                playerName,
-                serverName
-        );
+    public static Component render(String template, RenderContext context) {
+        Objects.requireNonNull(template, "template");
+        Objects.requireNonNull(context, "context");
+
+        String preparedTemplate = prepareTemplate(template, context);
 
         return MESSAGE_PARSER.parseComponent(
                 preparedTemplate,
@@ -41,8 +48,7 @@ public final class MessageRenderer {
 
         String preparedTemplate = prepareTemplate(
                 template,
-                "Player",
-                "Minecraft Server"
+                RenderContext.simple("Player", "Minecraft Server")
         );
 
         /*
@@ -53,18 +59,41 @@ public final class MessageRenderer {
         MESSAGE_PARSER.parseNode(preparedTemplate);
     }
 
-    private static String prepareTemplate(
+    public static String prepareTemplate(
             String template,
-            String playerName,
-            String serverName
+            RenderContext context
     ) {
-        return template
-                .replace("{player}", escapeLiteral(playerName))
-                .replace("{server}", escapeLiteral(serverName));
+        Map<String, String> values = new LinkedHashMap<>();
+        values.put("player", escapeLiteral(context.player));
+        values.put("server", escapeLiteral(context.server));
+        values.put("theme", escapeLiteral(context.theme));
+        values.put("season", escapeLiteral(context.season));
+        values.put("year", escapeLiteral(context.year));
+        values.put("month", escapeLiteral(context.month));
+        values.put("day", escapeLiteral(context.day));
+        values.put("date", escapeLiteral(context.date));
+        values.put("next_theme", escapeLiteral(context.nextTheme));
+        values.put(
+                "days_until_next_theme",
+                escapeLiteral(context.daysUntilNextTheme)
+        );
+
+        Matcher matcher = PLACEHOLDER_PATTERN.matcher(template);
+        StringBuilder prepared = new StringBuilder();
+        while (matcher.find()) {
+            String replacement = values.get(matcher.group(1));
+            matcher.appendReplacement(
+                    prepared,
+                    Matcher.quoteReplacement(replacement)
+            );
+        }
+        matcher.appendTail(prepared);
+        return prepared.toString();
     }
 
     private static String escapeLiteral(String value) {
-        return value
+        String safe = value == null ? "" : value;
+        return safe
                 .replace("\\", "\\\\")
                 .replace("<", "\\<");
     }

@@ -1,0 +1,259 @@
+{
+  "id": "spring",
+  "displayName": "Spring",
+  "enabled": true,
+  "category": "SEASON",
+  "priority": 10,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "03-01",
+    "end": "05-31"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.35,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "spring_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Pick a patch of sunny grass for your first home.</gray>"
+        ]
+      },
+      {
+        "id": "spring_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome to {server}, {player}!</bold></green>",
+          "<gray>Your first spring here starts with a single sapling.</gray>"
+        ]
+      },
+      {
+        "id": "spring_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player}, welcome to {server}!</bold></green>",
+          "<gray>A fresh world awaits. Mind the bees on your way in!</gray>"
+        ]
+      },
+      {
+        "id": "spring_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Pull up a lily pad and meet the neighbors.</gray>"
+        ]
+      },
+      {
+        "id": "spring_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome aboard, {player}!</bold></green>",
+          "<gray>May your first garden grow faster than your to-do list.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "spring_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>The bees are out. Your crops have management again.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>Someone left the greenhouse door open. On purpose, for once.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<green>A single dandelion could be the start of a very yellow castle.</green>"
+        ]
+      },
+      {
+        "id": "spring_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>Rain today. Free irrigation for the entire server!</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Your sapling grew while you were gone. It owns the roof now.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Spring cleaning begins with one chest labeled Misc 2.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>The meadow is calling. Bring shears.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<green>First rule of gardening: check for creepers before picking flowers.</green>"
+        ]
+      },
+      {
+        "id": "spring_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>The cherry petals are back on the path.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>One more flower pot would really tie the base together.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>The frogs are rehearsing down by the pond.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>Good news for the wheat. Bad news for your dry socks.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<green>A bee just flew straight into the window. Again.</green>"
+        ]
+      },
+      {
+        "id": "spring_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>Time to plant something you won't immediately turn into planks.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Your lawn has been promoted to wildflower meadow.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>That little oak would make a fine treehouse someday.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>A rabbit has requested a tour of the carrot patch.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<green>Spring forecast: light showers with scattered skeletons.</green>"
+        ]
+      },
+      {
+        "id": "spring_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>You can fit a garden on a roof. Just saying.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>The village flower show could use a dark horse. Or a pink sheep.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>A new path through the orchard sounds like a fine afternoon.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Welcome back, {player}!</bold></green>",
+          "<gray>The tulips survived another night. How's the fence?</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<green>Take the scenic route past the blossom trees today.</green>"
+        ]
+      },
+      {
+        "id": "spring_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>{player} is back on {server}!</bold></green>",
+          "<gray>Even the compost bin looks optimistic.</gray>"
+        ]
+      },
+      {
+        "id": "spring_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<green><bold>Happy spring, {player}!</bold></green>",
+          "<gray>Somewhere a farmer just planted your dinner.</gray>"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "stonehaven_yuletide",
+  "displayName": "StoneHaven Yuletide",
+  "enabled": true,
+  "category": "CUSTOM",
+  "priority": 200,
+  "schedule": {
+    "type": "DATE_RANGE",
+    "start": "2026-12-20",
+    "end": "2026-12-25"
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "stonehaven_yuletide_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome to StoneHaven, {player}!</bold></gold>",
+          "<gray>The tree near Pumpkin Tower is lit. Open your gifts on Christmas Day.</gray>"
+        ]
+      },
+      {
+        "id": "stonehaven_yuletide_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<red>A yuletide traveler has arrived.</red>",
+          "<green>Find the tree near Pumpkin Tower, {player}, and save your gifts for Christmas Day.</green>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "stonehaven_yuletide_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold>Welcome back to StoneHaven, {player}.</gold>",
+          "<gray>The tree near Pumpkin Tower is waiting. Open gifts on Christmas Day.</gray>"
+        ]
+      },
+      {
+        "id": "stonehaven_yuletide_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<red>The yuletide lights are on, {player}.</red>",
+          "<green>Stop by the tree near Pumpkin Tower and open gifts on Christmas Day.</green>"
+        ]
+      }
+    ]
+  }
+}

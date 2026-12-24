@@ -32,6 +32,7 @@ bin/
 
 run/
 run-production/
+logs/
 
 # java
 
@@ -39,4 +40,8 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
-/logs/latest.log
+
+# local staging and editor files
+
+DJG-v2/
+.cursor/

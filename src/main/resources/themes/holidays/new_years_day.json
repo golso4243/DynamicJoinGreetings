@@ -1,0 +1,224 @@
+{
+  "id": "new_years_day",
+  "displayName": "New Year's Day",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 1,
+    "day": 1
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "new_years_day_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>A new year and a brand-new world to explore.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome to {server}, {player}!</bold></gold>",
+          "<gray>Your first chapter starts on the very first day.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player}, welcome to {server}!</bold></gold>",
+          "<gray>We couldn't ask for a better way to start the year than a new neighbor.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>Pick a hill and dream big. You've got all year.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome aboard, {player}!</bold></gold>",
+          "<gray>What will your first block of the year become?</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "new_years_day_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>New year. New adventures. Same unfinished mega base.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>This is the year you label every chest. We believe in you.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>New Year's Day on {server}!</bold></gold>",
+          "<gray>Your first sunrise of the year is worth climbing for.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>Resolution number one: carry a water bucket.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>The calendar is fresh. The creeper holes are familiar.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>A single sapling is a good way to start the year.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>New Year's Day on {server}!</bold></gold>",
+          "<gray>Your dog is already excited about this year's walks.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>First order of business: find out who left the fireworks running.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>A big build starts with a very small dirt outline.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>Here's to another year of finding our way home.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>New Year's Day on {server}!</bold></gold>",
+          "<gray>A new map for a new adventure sounds just right.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>The villagers have resolved to keep their prices exactly the same.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>Try a block palette you've never used before.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>Your first diamond this year deserves an item frame.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>New Year's Day on {server}!</bold></gold>",
+          "<gray>A blank book and quill await this year's plans.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>The bakery is serving breakfast to last night's cleanup crew.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>One year older, one block higher.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>May this year's tunnels lead somewhere wonderful.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>New Year's Day on {server}!</bold></gold>",
+          "<gray>Today feels like a fine day to reconnect two towns by rail.</gray>"
+        ]
+      },
+      {
+        "id": "new_years_day_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy New Year, {player}!</bold></gold>",
+          "<gray>We're glad to start another year with you.</gray>"
+        ]
+      }
+    ]
+  }
+}

@@ -2,6 +2,33 @@
 
 All notable changes to Dynamic Join Greetings are documented here.
 
+## [2.0.0+26.3] - 2026-12-24
+
+### Added
+
+- Calendar themes for four seasons, two holiday periods, and ten holiday dates.
+- 490 bundled greetings: 90 first-time and 400 returning, including the original 60 ordinary messages.
+- Theme modes `AUTO`, `MANUAL`, and `OFF`, plus timed overrides such as `30m`, `6h`, and `2d`.
+- Message modes `REPLACE`, `MIX`, and `APPEND`.
+- Placeholders `{theme}`, `{season}`, `{year}`, `{month}`, `{day}`, `{date}`, `{next_theme}`, and `{days_until_next_theme}`.
+- Operator commands for listing, previewing, enabling, disabling, and testing themes.
+- Configuration migration from version 1 to version 2.
+- Custom theme directory for server-specific events.
+
+### Changed
+
+- Fresh installations start in `AUTO` with timezone `America/Chicago`.
+- Upgraded version 1 configurations migrate to version 2 with themes `OFF` so live greeting behavior stays unchanged until an operator opts into `AUTO`.
+- Theme evaluation uses the configured timezone at actual delivery time, including delayed greetings that cross midnight.
+- Preview, status, calendar, and testdate queries no longer consume live or simulation selection state.
+
+### Compatibility
+
+- Minecraft 26.3
+- Fabric Loader 0.20.1 or newer
+- Fabric API 0.170.0+26.3
+- Java 25
+
 ## [1.0.5+26.3] - 2026-12-24
 
 ### Changed

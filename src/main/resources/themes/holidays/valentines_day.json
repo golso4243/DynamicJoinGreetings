@@ -1,0 +1,224 @@
+{
+  "id": "valentines_day",
+  "displayName": "Valentine's Day",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 2,
+    "day": 14
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "valentines_day_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Take a rose and make yourself at home.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Welcome to {server}, {player}!</bold></light_purple>",
+          "<gray>Love at first spawn? Give it a minute.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>{player}, welcome to {server}!</bold></light_purple>",
+          "<gray>Your first adventure here deserves a flower garden.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>We saved the last cookie for our newest neighbor.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Welcome aboard, {player}!</bold></light_purple>",
+          "<gray>There's a spot for you on the tandem boat.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "valentines_day_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Roses are red. Lapis is blue. Your dog has been waiting for you.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>A diamond is forever unless you drop it in lava.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Valentine's Day on {server}!</bold></light_purple>",
+          "<gray>The perfect date starts with two boats and ends with one.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Someone left a poppy on the doorstep.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>The iron golem has flowers and better manners than most.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Your pickaxe deserves a little Mending today.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Valentine's Day on {server}!</bold></light_purple>",
+          "<gray>The way to a villager's heart is apparently emeralds.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Two beds side by side. A classic.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Your secret admirer has suspiciously green pixels.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Find someone who looks at you the way a wolf looks at a bone.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Valentine's Day on {server}!</bold></light_purple>",
+          "<gray>The florist would like payment before delivery.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>A cake for two still has seven slices. Good luck.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Write a little note and leave it in a friend's mailbox.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Your heart-shaped pond is one block off center.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Valentine's Day on {server}!</bold></light_purple>",
+          "<gray>Nothing says friendship like showing up with spare gear.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Cupid traded his bow for a crossbow. Take cover.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Your cat brought you a gift. Try to look pleased.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>A sunset picnic sounds lovely. Pack torches.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Valentine's Day on {server}!</bold></light_purple>",
+          "<gray>Today's love language is inventory space.</gray>"
+        ]
+      },
+      {
+        "id": "valentines_day_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<light_purple><bold>Happy Valentine's Day, {player}!</bold></light_purple>",
+          "<gray>Give your favorite builder a stack of their favorite block.</gray>"
+        ]
+      }
+    ]
+  }
+}

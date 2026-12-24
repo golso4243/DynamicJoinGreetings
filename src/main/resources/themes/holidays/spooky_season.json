@@ -1,0 +1,259 @@
+{
+  "id": "spooky_season",
+  "displayName": "Spooky Season",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 50,
+  "schedule": {
+    "type": "ANNUAL_RANGE",
+    "start": "10-01",
+    "end": "10-30"
+  },
+  "messageMode": "MIX",
+  "themedMessageChance": 0.7,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "spooky_season_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>We left a lantern burning for you. It just went out.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome to {server}, {player}!</bold></dark_purple>",
+          "<gray>Welcome to the neighborhood. Ignore the whispers.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player}, welcome to {server}!</bold></dark_purple>",
+          "<gray>Your first night here comes with complimentary goosebumps.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Pick a door. Preferably one with light behind it.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome aboard, {player}!</bold></dark_purple>",
+          "<gray>The pumpkins voted to let you in.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "spooky_season_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>That cave noise was probably nothing. Probably.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome back, {player}!</bold></dark_purple>",
+          "<gray>One of the armor stands turned around.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple>Your shadow loaded a little late today.</dark_purple>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player} is back on {server}!</bold></dark_purple>",
+          "<gray>The cellar door is open again.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>A bat just paid rent in your attic.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>The pumpkins keep facing the house.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome back, {player}!</bold></dark_purple>",
+          "<gray>Someone's been ringing the village bell after dark.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple>That scarecrow was two blocks farther away yesterday.</dark_purple>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player} is back on {server}!</bold></dark_purple>",
+          "<gray>The moon looks a little too close tonight.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Did your chest just breathe?</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>There are muddy footprints on the ceiling.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome back, {player}!</bold></dark_purple>",
+          "<gray>A black cat has claimed your crafting table.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple>The graveyard needs a gardener. Short hours, long nights.</dark_purple>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player} is back on {server}!</bold></dark_purple>",
+          "<gray>That empty minecart came back full.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>The fog would like a word with you.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Something knocked from inside the bookshelf.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome back, {player}!</bold></dark_purple>",
+          "<gray>The attic has music. You don't own a jukebox.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple>The cobwebs are load-bearing now.</dark_purple>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player} is back on {server}!</bold></dark_purple>",
+          "<gray>The last torch in the tunnel is flickering.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Your pumpkin has more teeth than you remember.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_21",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Someone dug a staircase under the stairs.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_22",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Welcome back, {player}!</bold></dark_purple>",
+          "<gray>The mirror blinked first.</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_23",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple>A witch is asking about your potion recipes.</dark_purple>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_24",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>{player} is back on {server}!</bold></dark_purple>",
+          "<gray>Who taught the skeletons to knock?</gray>"
+        ]
+      },
+      {
+        "id": "spooky_season_return_25",
+        "weight": 1.0,
+        "lines": [
+          "<dark_purple><bold>Spooky greetings, {player}!</bold></dark_purple>",
+          "<gray>Perfect night to build a haunted house. Or discover you already live in one.</gray>"
+        ]
+      }
+    ]
+  }
+}

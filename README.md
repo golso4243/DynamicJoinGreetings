@@ -2,26 +2,25 @@
 
 Dynamic Join Greetings is a server-side Fabric mod that sends configurable messages when players join a Minecraft server.
 
-It supports separate greetings for first-time and returning players, weighted random selection, repeat prevention, shuffle bags, configurable audiences, delayed delivery, Simplified Text Format, and safe player/server placeholders.
+Version 2.0.0 adds calendar themes, seasonal and holiday catalogs, timed overrides, and safe migration from the 1.x configuration format. The mod remains server-only.
 
 ## Features
 
 - Separate first-time and returning-player message pools
 - Persistent UUID-based player history
 - Automatic migration of players from existing Minecraft player data
-- Weighted random message selection
-- No-repeat selection
-- Shuffle-bag selection
+- Weighted random, no-repeat, and shuffle-bag selection
 - Per-player or server-wide selection history
 - Configurable message delay
 - Player-only, broadcast, or combined audiences
-- Multi-line messages
-- Simplified Text Format colors and formatting
-- Safe `{player}` and `{server}` placeholders
+- Multi-line messages with Simplified Text Format
+- Calendar themes for seasons, holiday periods, and holiday dates
+- `AUTO`, `MANUAL`, and `OFF` theme modes plus timed overrides
+- `REPLACE`, `MIX`, and `APPEND` theme blending
+- Safe placeholders, including date and theme values
 - Live configuration reloads
-- Preview, simulation, and status commands
+- Preview, simulation, status, calendar, and testdate commands
 - Automatic recovery from damaged player-history files
-- Server-side only; clients do not need the mod
 
 ## Requirements
 
@@ -36,7 +35,7 @@ Placeholder API is bundled inside the mod and does not need to be installed sepa
 
 1. Install Fabric Loader on the server.
 2. Install Fabric API.
-3. Place the Dynamic Join Greetings JAR in the server’s `mods` folder.
+3. Place the Dynamic Join Greetings JAR in the server's `mods` folder.
 4. Start the server.
 5. Edit the generated configuration:
 
@@ -52,206 +51,193 @@ config/dynamic-join-greetings.json
 
 Clients do not need to install Dynamic Join Greetings.
 
+## Fresh installs and upgrades
+
+Fresh installations write configuration version 2 and start with:
+
+- `themes.mode`: `AUTO`
+- `themes.timezone`: `America/Chicago`
+- all category switches enabled
+- `fallbackToDefault`: `true`
+- `messageMode`: `REPLACE`
+- `themedMessageChance`: `0.75`
+- `manualTheme`: `christmas_day` as an inactive preference
+
+When a version 1 file is found, the original bytes are backed up to `config/dynamic-join-greetings.json.v1.bak` if that backup does not already exist. Existing values, pools, IDs, weights, audiences, delay, server name, selection settings, and unknown fields are preserved. Missing version 2 settings are added, and `themes.mode` is set to `OFF` so live greetings stay the same until you opt in:
+
+```text
+/joingreetings theme auto
+```
+
+A malformed primary configuration is left intact. Greetings stay disabled until the file is repaired and reloaded. Future `configVersion` values are never downgraded.
+
+## Directory tree
+
+```text
+config/dynamic-join-greetings.json
+config/dynamic-join-greetings.json.v1.bak
+config/dynamic-join-greetings/theme-state.json
+config/dynamic-join-greetings/seeded-themes.json
+config/dynamic-join-greetings/themes/seasons/
+config/dynamic-join-greetings/themes/holidays/
+config/dynamic-join-greetings/themes/custom/
+```
+
+Bundled themes are copied once. Later edits and intentional deletions survive restarts. New bundled files can be installed once if they were never seeded. Existing paths are never overwritten.
+
 ## Configuration
 
-The generated configuration contains 10 first-time greetings and 50 returning-player greetings. The shortened example below shows the structure:
-
-```json
-{
-  "configVersion": 1,
-  "enabled": true,
-  "serverName": "Minecraft Server",
-  "delayTicks": 40,
-  "selection": {
-    "mode": "SHUFFLE_BAG",
-    "avoidImmediateRepeats": true,
-    "rememberPerPlayer": true
-  },
-  "firstJoin": {
-    "enabled": true,
-    "audience": "PLAYER",
-    "messages": [
-      {
-        "id": "first_welcome",
-        "weight": 1.0,
-        "lines": [
-          "<gold><bold>Welcome to {server}, {player}!</bold></gold>",
-          "<gray>Your first adventure begins here.</gray>"
-        ]
-      },
-      {
-        "id": "first_new_chapter",
-        "weight": 1.0,
-        "lines": [
-          "<yellow>Welcome, {player}!</yellow>",
-          "<gray>A new chapter awaits you on {server}.</gray>"
-        ]
-      }
-    ]
-  },
-  "returningJoin": {
-    "enabled": true,
-    "audience": "PLAYER",
-    "messages": [
-      {
-        "id": "return_welcome_back",
-        "weight": 1.0,
-        "lines": [
-          "<gold>Welcome back, <yellow>{player}</yellow>!</gold>"
-        ]
-      },
-      {
-        "id": "return_adventure",
-        "weight": 1.0,
-        "lines": [
-          "<yellow>Another adventure awaits, {player}!</yellow>"
-        ]
-      },
-      {
-        "id": "return_home",
-        "weight": 1.0,
-        "lines": [
-          "<gold>Welcome home, {player}.</gold>",
-          "<gray>It is good to see you again on {server}.</gray>"
-        ]
-      }
-    ]
-  }
-}
-```
+The generated configuration contains 10 first-time greetings and 50 returning-player greetings, plus the themes object. Theme files live in the directories above and are discovered recursively.
 
 ### General settings
 
-| Setting | Description |
-|---|---|
-| `configVersion` | Configuration format version. Currently `1`. |
-| `enabled` | Enables or disables all automatic greetings. |
-| `serverName` | Value used for the `{server}` placeholder. |
-| `delayTicks` | Delay before delivery. Twenty ticks is approximately one second. Valid range: `0–1200`. |
+| Setting | Default | Description |
+|---|---|---|
+| `configVersion` | `2` | Configuration format version. |
+| `enabled` | `true` | Hard gate for all automatic greetings. |
+| `serverName` | `Minecraft Server` | Value used for `{server}`. |
+| `delayTicks` | `40` | Delay before delivery. Valid range: `0–1200`. |
+
+### Theme settings
+
+| Setting | Default | Description |
+|---|---|---|
+| `themes.mode` | `AUTO` on fresh installs, `OFF` after a v1 upgrade | `AUTO`, `MANUAL`, or `OFF`. `OFF` disables themes only. |
+| `themes.timezone` | `America/Chicago` | Zone used for calendar dates and local midnight. |
+| `themes.manualTheme` | `christmas_day` | Theme used while `MANUAL` is active. |
+| `themes.seasonsEnabled` | `true` | Enables `SEASON` themes. |
+| `themes.holidaysEnabled` | `true` | Enables `HOLIDAY` themes. |
+| `themes.customEventsEnabled` | `true` | Enables `CUSTOM` themes. |
+| `themes.fallbackToDefault` | `true` | Uses ordinary greetings when a themed pool is unavailable. |
+| `themes.messageMode` | `REPLACE` | Global `REPLACE`, `MIX`, or `APPEND`. |
+| `themes.themedMessageChance` | `0.75` | MIX chance from `0.0` to `1.0`. |
+
+A theme file requires `id`, `displayName`, `enabled`, `category`, `priority`, and `schedule`. Optional `messageMode` and `themedMessageChance` inherit the global values when omitted. Optional `firstJoin` and `returningJoin` sections contain `enabled` and `messages`. Audience is inherited from the matching ordinary pool.
 
 ### Selection modes
 
-The `selection.mode` setting supports:
-
-#### `RANDOM`
-
-Selects an entry using its configured weight.
-
-When `avoidImmediateRepeats` is enabled, the previously selected entry is excluded when another entry is available.
-
-#### `NO_REPEAT`
-
-Uses weighted random selection while always preventing the same message from being selected twice consecutively.
-
-#### `SHUFFLE_BAG`
-
-Places every message into a randomized bag and uses each one before refilling it.
-
-Weights influence the order in which entries enter the bag. Every configured entry still appears once during each complete cycle.
-
-### Selection settings
-
-| Setting | Description |
+| Mode | Behavior |
 |---|---|
-| `mode` | `RANDOM`, `NO_REPEAT`, or `SHUFFLE_BAG`. |
-| `avoidImmediateRepeats` | Prevents an immediate repeat when possible. |
-| `rememberPerPlayer` | When `true`, each player has independent selection history. When `false`, the pool uses shared server-wide history. |
+| `RANDOM` | Weighted random selection. |
+| `NO_REPEAT` | Weighted selection that always avoids an immediate repeat when possible. |
+| `SHUFFLE_BAG` | Uses every entry once before refilling. |
+
+| Setting | Default | Description |
+|---|---|---|
+| `selection.mode` | `SHUFFLE_BAG` | Selection algorithm. |
+| `selection.avoidImmediateRepeats` | `true` | Prevents an immediate repeat when possible. |
+| `selection.rememberPerPlayer` | `true` | Independent history per player when `true`. |
 
 Selection state is held in memory and resets when the server restarts or the configuration reloads. Player first-join history remains persistent.
 
 ### Message pools
 
-Both `firstJoin` and `returningJoin` contain:
-
 | Setting | Description |
 |---|---|
-| `enabled` | Enables or disables this message pool. |
-| `audience` | Determines who receives the message. |
-| `messages` | List of selectable message entries. |
+| `enabled` | Hard gate for this ordinary pool. |
+| `audience` | `PLAYER`, `BROADCAST`, or `BOTH`. |
+| `messages` | Selectable entries with unique `id`, positive finite `weight`, and one or more non-blank `lines`. |
 
-### Audiences
+## Calendar and precedence
 
-| Audience | Behavior |
-|---|---|
-| `PLAYER` | Sends the greeting only to the joining player. |
-| `BROADCAST` | Sends it to all online players except the joining player. |
-| `BOTH` | Sends it to every online player, including the joining player. |
+Theme evaluation uses one instant and the configured timezone at delivery time. Delayed greetings that cross midnight use the date at delivery.
 
-### Message entries
+Supported schedules, inclusive at both ends:
 
-Each message entry contains:
+- `FIXED_DATE` with numeric `month` and `day`, yearly. February 29 matches leap years only.
+- `ANNUAL_RANGE` with `MM-DD` `start` and `end`, yearly. Ranges may wrap New Year. Winter `12-01` through `02-29` ends on February 28 in common years.
+- `WESTERN_EASTER` for Gregorian Easter Sunday.
+- `NTH_WEEKDAY` with `month`, uppercase `weekday`, and `ordinal` 1–5. Missing fifth weekdays are skipped.
+- `DATE_RANGE` with ISO `start` and `end`. One-day ranges are allowed. Reversed dates are rejected. These ranges do not recur.
 
-| Setting | Description |
-|---|---|
-| `id` | Unique identifier within its pool. |
-| `weight` | Relative selection weight. Must be greater than zero. |
-| `lines` | One or more lines using Placeholder API’s Simplified Text Format. |
+Precedence:
 
-Example weighted pool:
+1. Global `enabled` and the matching ordinary pool's `enabled` flag remain hard gates.
+2. A valid unexpired timed override wins over the saved mode, including `OFF`.
+3. `OFF` uses ordinary greetings.
+4. `MANUAL` ignores the schedule but still respects enabled flags and category switches.
+5. `AUTO` selects the highest priority match, breaking ties by ascending theme ID.
+6. If no theme matches, ordinary greetings are used.
 
-```json
-"messages": [
-  {
-    "id": "common",
-    "weight": 5.0,
-    "lines": [
-      "<green>Welcome back, {player}!</green>"
-    ]
-  },
-  {
-    "id": "rare",
-    "weight": 1.0,
-    "lines": [
-      "<gold><bold>A legendary return!</bold></gold>"
-    ]
-  }
-]
-```
+Bundled priorities are seasons `10`, holiday periods `50`, and holiday dates `100`. A custom priority of `200` wins over Christmas.
 
-In weighted random selection, `common` is five times as likely to be selected as `rare`.
+The next-theme query reports the next actual change of winning theme, including a return to Default. Hidden lower-priority starts and MIX rolls are not treated as changes. The search horizon is 400 local days. `{days_until_next_theme}` uses local date differences, including `0` for later today. If no transition is known, the next theme is `None` and the day count is empty.
+
+## Message modes
+
+- `REPLACE` selects one themed entry and ignores chance.
+- `MIX` draws once per greeting. At `0` the ordinary pool is always used. At `1` the themed pool is always used.
+- `APPEND` selects one ordinary entry and then one themed entry, preserving line order.
+
+If a themed pool is unavailable and `fallbackToDefault` is `true`, one ordinary entry is used. If fallback is `false`, an unavailable themed selection is suppressed. `APPEND` still sends its ordinary part once.
 
 ## Placeholders
 
 | Placeholder | Replacement |
 |---|---|
-| `{player}` | Joining or previewing player’s current username |
+| `{player}` | Joining or previewing player's current username |
 | `{server}` | Configured `serverName` |
+| `{theme}` | Active theme display name, or `Default` |
+| `{season}` | Northern Hemisphere meteorological season |
+| `{year}` | Local year |
+| `{month}` | English month name |
+| `{day}` | English weekday name |
+| `{date}` | Date such as `December 24, 2026` |
+| `{next_theme}` | Next winning theme display name, or `None` |
+| `{days_until_next_theme}` | Local day count until that change, or empty |
 
-Placeholder values are escaped before message parsing and treated as literal text. They cannot inject formatting tags, commands, hover events, or click events.
+Placeholder values are inserted literally in one pass and escaped before message parsing. Unknown placeholders are left unchanged.
 
 ## Message formatting
 
-Message lines use [Placeholder API’s Simplified Text Format](https://placeholders.pb4.eu/user/text-format/).
-
-Examples:
-
-```text
-<gold>Gold text</gold>
-<red><bold>Bold red text</bold></red>
-<gradient:#F6C344:#FF8C32>Gradient text</gradient>
-<rainbow>Rainbow text</rainbow>
-```
-
-Most formatting tags can be explicitly closed with `</tag>` or automatically closed with `</>`. Although closing tags are optional, an unclosed style continues to the end of the message. Use `<reset>` when you need to close all active formatting.
-
-The available formatting includes named and RGB colors, text decorations, gradients, hover text, click actions, fonts, translations, and keybinds. Because configuration files are controlled by server administrators, interactive click and hover tags should only be added to trusted messages.
+Message lines use [Placeholder API's Simplified Text Format](https://placeholders.pb4.eu/user/text-format/). Interactive click and hover tags should only be added to trusted messages.
 
 ## Commands
 
-All commands require vanilla permission level 2 (`GAMEMASTERS`) or higher.
+All commands require vanilla permission level 2 (`GAMEMASTERS`) or higher. Status, reload, and theme queries work from the console. Preview commands stay private.
 
 | Command | Description |
 |---|---|
-| `/joingreetings status` | Displays the active configuration summary. |
-| `/joingreetings reload` | Validates and reloads the configuration. |
-| `/joingreetings preview first` | Immediately previews a selected first-time greeting. |
-| `/joingreetings preview returning` | Immediately previews a selected returning greeting. |
-| `/joingreetings simulate first` | Simulates the complete first-time workflow without changing player history. |
-| `/joingreetings simulate returning` | Simulates the complete returning workflow without changing player history. |
+| `/joingreetings status [page]` | Shows configuration, theme, and diagnostic details. |
+| `/joingreetings reload` | Validates and reloads the complete configuration. Invalid reloads keep the last good snapshot. |
+| `/joingreetings preview first` | Privately previews the effective first-time greeting. |
+| `/joingreetings preview returning` | Privately previews the effective returning greeting. |
+| `/joingreetings simulate first` | Simulates the first-time workflow without changing player history. |
+| `/joingreetings simulate returning` | Simulates the returning workflow without changing player history. |
+| `/joingreetings theme list [page]` | Lists loaded themes. |
+| `/joingreetings theme current` | Shows the current theme decision. |
+| `/joingreetings theme set <id>` | Permanently selects a theme in `MANUAL` mode. |
+| `/joingreetings theme set <id> <duration>` | Temporarily forces a theme. Examples: `30m`, `6h`, `2d`. |
+| `/joingreetings theme auto` | Restores calendar selection and cancels any temporary override. |
+| `/joingreetings theme off` | Disables themes and cancels any temporary override. |
+| `/joingreetings theme enable <id>` | Enables a theme and saves the file. |
+| `/joingreetings theme disable <id>` | Disables a theme and saves the file. |
+| `/joingreetings theme preview <id> [first\|returning]` | Privately previews one theme, including disabled themes. Default pool is returning. |
+| `/joingreetings theme calendar [page]` | Lists upcoming effective transitions. |
+| `/joingreetings theme testdate <yyyy-MM-dd>` | Reports the hypothetical `AUTO` winner, competing matches, and tie-breaks. |
 
-Preview commands always send the result only to the administrator.
+If a configuration or theme file changed on disk, mutation commands ask you to reload instead of overwriting the pending edit.
 
-Simulation commands honor the configured delay and audience. Simulations use separate selection history and do not change whether the administrator is considered a first-time or returning player.
+## Safe editing and rollback
+
+1. Stop or leave the server running, then edit JSON files as UTF-8.
+2. Run `/joingreetings reload`.
+3. If reload fails, the previous snapshot stays active. Repair the file and reload again.
+4. To roll back a version 1 upgrade, restore `dynamic-join-greetings.json.v1.bak` and reinstall the previous JAR if needed.
+5. To disable one holiday, run `/joingreetings theme disable halloween` or set `"enabled": false` in that theme file.
+6. After testing a forced theme, run `/joingreetings theme auto`.
+
+Do not manually edit `players.json` while the server is running. World UUID history is stored separately and is not part of theme migration.
+
+## Custom theme example
+
+Copy [docs/examples/stonehaven_yuletide.json](docs/examples/stonehaven_yuletide.json) to:
+
+```text
+config/dynamic-join-greetings/themes/custom/stonehaven_yuletide.json
+```
+
+That example uses id `stonehaven_yuletide`, category `CUSTOM`, priority `200`, and `DATE_RANGE` `2026-12-20` through `2026-12-25`. It reminds players about the tree near Pumpkin Tower and opening gifts on Christmas Day. Keep custom examples out of the bundled catalog unless you intend to ship them.
 
 ## Player history
 
@@ -267,19 +253,15 @@ When the mod is first installed on an existing server, it scans:
 <world>/players/data
 ```
 
-Existing player UUIDs are imported as returning players. This prevents established community members from receiving first-time greetings after the mod is installed.
+Existing player UUIDs are imported as returning players.
 
 If `players.json` becomes malformed or uses an unsupported schema version:
 
 1. The damaged file is renamed to a timestamped `.bak` file.
-2. History is rebuilt from Minecraft’s existing player data.
+2. History is rebuilt from Minecraft's existing player data.
 3. The server continues starting normally.
 
-Do not manually edit `players.json` while the server is running.
-
 ## Building from source
-
-Clone the repository and run:
 
 ### Windows
 
@@ -293,17 +275,9 @@ Clone the repository and run:
 ./gradlew clean build
 ```
 
-Built JARs are placed in:
+Built JARs are placed in `build/libs`. Run the automated test suite with `.\gradlew.bat clean test`.
 
-```text
-build/libs
-```
-
-Run the automated test suite with:
-
-```powershell
-.\gradlew.bat clean test
-```
+Live-server checks that were not automated are listed in [docs/MANUAL_CHECKS.md](docs/MANUAL_CHECKS.md).
 
 ## License
 

@@ -1,0 +1,224 @@
+{
+  "id": "halloween",
+  "displayName": "Halloween",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 10,
+    "day": 31
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "halloween_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Your name just appeared in the guest book by itself.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome to {server}, {player}!</bold></gold>",
+          "<gray>Come in quickly. Something's right behind you.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player}, welcome to {server}!</bold></gold>",
+          "<gray>Our newest guest gets the first pick of the candy.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Welcome to your first Halloween here. Keep a torch handy.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome aboard, {player}!</bold></gold>",
+          "<gray>The gate creaked open just for you.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "halloween_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Something followed you into the server.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Trick or treat! The dispenser chooses.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Halloween on {server}!</bold></gold>",
+          "<gray>The skeleton arrived in costume. He's going as you.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>There's a witch at the door and she's selling cookies.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Your bed is occupied. The room is empty.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The jack-o'-lantern just winked.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Halloween on {server}!</bold></gold>",
+          "<gray>A phantom wants to discuss your sleep schedule.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The candy bowl says take one. The hopper took everything.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The haunted mansion tour has one rule. Stay together.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>That spider is wearing eight tiny boots.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Halloween on {server}!</bold></gold>",
+          "<gray>The villagers locked their doors a little early tonight.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Your pumpkin mask fooled everyone except the cat.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The trick was a pressure plate. The treat was a long fall.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Something in the well just said your name.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Halloween on {server}!</bold></gold>",
+          "<gray>A zombie showed up dressed as a villager. Awkward.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The bats are in charge of decorations tonight.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>Who put a lectern in the crypt? And who turned the page?</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The last guest left in a hurry. Their boots are still here.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Halloween on {server}!</bold></gold>",
+          "<gray>Three knocks means candy. Four means run.</gray>"
+        ]
+      },
+      {
+        "id": "halloween_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Halloween, {player}!</bold></gold>",
+          "<gray>The moon is up, the gate is open, and the hunt begins.</gray>"
+        ]
+      }
+    ]
+  }
+}

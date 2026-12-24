@@ -1,0 +1,224 @@
+{
+  "id": "independence_day",
+  "displayName": "Independence Day",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "FIXED_DATE",
+    "month": 7,
+    "day": 4
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "independence_day_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Your first night here comes with a fireworks show in mind.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome to {server}, {player}!</bold></aqua>",
+          "<gray>Find a hillside with a good view of the sky.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>{player}, welcome to {server}!</bold></aqua>",
+          "<gray>Grab a picnic blanket and join the crowd.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>We saved a seat on the pier for our newest neighbor.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Welcome aboard, {player}!</bold></aqua>",
+          "<gray>Pick a banner and help us decorate the town.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "independence_day_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>The fireworks crew would like their gunpowder back.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Red, white, and blue wool are having a big day.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Independence Day on {server}!</bold></aqua>",
+          "<gray>Bring a blanket. The hill has the best view.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>That rocket was meant for the sky, not the barn.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>The grill is hot and the potatoes are ready.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Someone invited a creeper to the fireworks committee.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Independence Day on {server}!</bold></aqua>",
+          "<gray>The parade route goes right past the bakery.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>A lake doubles the fireworks if you count reflections.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Your elytra stash is looking suspiciously festive.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Tonight's grand finale has twelve dispensers and one button.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Independence Day on {server}!</bold></aqua>",
+          "<gray>The picnic starts as soon as we find the missing cake.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>A flag on the tallest tower feels right today.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>The beach is open for competitive sandcastle building.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>We may have overestimated the size of the launch pad.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Independence Day on {server}!</bold></aqua>",
+          "<gray>Somebody save a melon slice for the drummer.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>An excellent day for a boat parade.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>The chickens are watching the sky with concern.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>Clear skies and a pocket full of rockets. Perfect.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Independence Day on {server}!</bold></aqua>",
+          "<gray>Your rooftop seats are worth at least two diamonds.</gray>"
+        ]
+      },
+      {
+        "id": "independence_day_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<aqua><bold>Happy Fourth of July, {player}!</bold></aqua>",
+          "<gray>The last spark fades. The cleanup crew logs off.</gray>"
+        ]
+      }
+    ]
+  }
+}

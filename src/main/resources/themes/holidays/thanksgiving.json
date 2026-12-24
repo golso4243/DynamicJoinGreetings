@@ -1,0 +1,225 @@
+{
+  "id": "thanksgiving",
+  "displayName": "Thanksgiving",
+  "enabled": true,
+  "category": "HOLIDAY",
+  "priority": 100,
+  "schedule": {
+    "type": "NTH_WEEKDAY",
+    "month": 11,
+    "weekday": "THURSDAY",
+    "ordinal": 4
+  },
+  "messageMode": "REPLACE",
+  "themedMessageChance": 1.0,
+  "firstJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "thanksgiving_first_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Pull up a chair. There's always room for one more.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_first_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome to {server}, {player}!</bold></gold>",
+          "<gray>We're thankful you chose to start your adventure here.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_first_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>{player}, welcome to {server}!</bold></gold>",
+          "<gray>Our newest neighbor gets the first slice of pie.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_first_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Take a seat by the fire and tell us what you plan to build.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_first_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Welcome aboard, {player}!</bold></gold>",
+          "<gray>Welcome to the table. The bread is still warm.</gray>"
+        ]
+      }
+    ]
+  },
+  "returningJoin": {
+    "enabled": true,
+    "messages": [
+      {
+        "id": "thanksgiving_return_01",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>We're glad you're part of this little world.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_02",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Save room for pumpkin pie.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_03",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Thanksgiving on {server}!</bold></gold>",
+          "<gray>The turkey looks suspiciously like a chicken.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_04",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Today's feast requires a second double chest.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_05",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>A quiet thank-you to whoever keeps replanting the wheat.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_06",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>The farmer brought enough bread for three villages.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_07",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Thanksgiving on {server}!</bold></gold>",
+          "<gray>Someone built a longer table. We still need chairs.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_08",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Your dog has been watching the oven for an hour.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_09",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Pass the potatoes and the occasional emerald.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_10",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>A good day to thank the friend who rescued your gear.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_11",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Thanksgiving on {server}!</bold></gold>",
+          "<gray>The pumpkin farm finally has its moment.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_12",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>The feast is ready. The guests are lost in the Nether.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_13",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>A warm hearth and familiar names make a fine evening.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_14",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Leftovers belong in the chest marked Tomorrow.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_15",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Thanksgiving on {server}!</bold></gold>",
+          "<gray>The village chef has strong opinions about beetroot soup.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_16",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>An extra place at the table is a lovely thing to build.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_17",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Here's to every neighbor who lights up the road home.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_18",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>The kitchen needs a bigger crafting grid.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_19",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Thanksgiving on {server}!</bold></gold>",
+          "<gray>Full hunger bar? There's always room for a cookie.</gray>"
+        ]
+      },
+      {
+        "id": "thanksgiving_return_20",
+        "weight": 1.0,
+        "lines": [
+          "<gold><bold>Happy Thanksgiving, {player}!</bold></gold>",
+          "<gray>Thank you for all the little things you add to this place.</gray>"
+        ]
+      }
+    ]
+  }
+}

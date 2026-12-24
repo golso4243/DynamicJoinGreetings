@@ -1,0 +1,18 @@
+[
+  "themes/seasons/spring.json",
+  "themes/seasons/summer.json",
+  "themes/seasons/autumn.json",
+  "themes/seasons/winter.json",
+  "themes/holidays/spooky_season.json",
+  "themes/holidays/christmas_season.json",
+  "themes/holidays/valentines_day.json",
+  "themes/holidays/st_patricks_day.json",
+  "themes/holidays/easter.json",
+  "themes/holidays/independence_day.json",
+  "themes/holidays/halloween.json",
+  "themes/holidays/thanksgiving.json",
+  "themes/holidays/christmas_eve.json",
+  "themes/holidays/christmas_day.json",
+  "themes/holidays/new_years_eve.json",
+  "themes/holidays/new_years_day.json"
+]

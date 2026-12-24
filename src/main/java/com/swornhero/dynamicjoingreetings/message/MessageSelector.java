@@ -39,32 +39,63 @@ public final class MessageSelector {
         );
 
         DynamicJoinGreetingsConfig.MessageEntry selected =
-                switch (settings.mode) {
-                    case RANDOM -> selectRandom(
-                            pool.messages,
-                            state.lastMessageId,
-                            settings.avoidImmediateRepeats
-                    );
-
-                    case NO_REPEAT -> selectRandom(
-                            pool.messages,
-                            state.lastMessageId,
-                            true
-                    );
-
-                    case SHUFFLE_BAG -> selectFromShuffleBag(
-                            pool.messages,
-                            state,
-                            settings.avoidImmediateRepeats
-                    );
-                };
+                choose(pool, settings, state);
 
         state.lastMessageId = selected.id;
         return selected;
     }
 
+    public static synchronized DynamicJoinGreetingsConfig.MessageEntry peek(
+            String poolName,
+            DynamicJoinGreetingsConfig.MessagePool pool,
+            DynamicJoinGreetingsConfig.SelectionSettings settings,
+            UUID playerId
+    ) {
+        if (pool.messages.isEmpty()) {
+            return null;
+        }
+
+        UUID historyOwner = settings.rememberPerPlayer
+                ? playerId
+                : null;
+
+        SelectionKey key = new SelectionKey(poolName, historyOwner);
+        SelectionState state = STATES.get(key);
+        SelectionState previewState = state == null
+                ? new SelectionState()
+                : state.copy();
+
+        return choose(pool, settings, previewState);
+    }
+
     public static synchronized void clear() {
         STATES.clear();
+    }
+
+    private static DynamicJoinGreetingsConfig.MessageEntry choose(
+            DynamicJoinGreetingsConfig.MessagePool pool,
+            DynamicJoinGreetingsConfig.SelectionSettings settings,
+            SelectionState state
+    ) {
+        return switch (settings.mode) {
+            case RANDOM -> selectRandom(
+                    pool.messages,
+                    state.lastMessageId,
+                    settings.avoidImmediateRepeats
+            );
+
+            case NO_REPEAT -> selectRandom(
+                    pool.messages,
+                    state.lastMessageId,
+                    true
+            );
+
+            case SHUFFLE_BAG -> selectFromShuffleBag(
+                    pool.messages,
+                    state,
+                    settings.avoidImmediateRepeats
+            );
+        };
     }
 
     private static DynamicJoinGreetingsConfig.MessageEntry selectRandom(
@@ -164,5 +195,12 @@ public final class MessageSelector {
         private String lastMessageId;
         private final Deque<DynamicJoinGreetingsConfig.MessageEntry>
                 shuffleBag = new ArrayDeque<>();
+
+        private SelectionState copy() {
+            SelectionState copy = new SelectionState();
+            copy.lastMessageId = lastMessageId;
+            copy.shuffleBag.addAll(shuffleBag);
+            return copy;
+        }
     }
 }
