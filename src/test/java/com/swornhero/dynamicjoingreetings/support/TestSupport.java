@@ -29,10 +29,14 @@ public final class TestSupport {
 
     public static Path projectRoot() {
         Path current = Path.of("").toAbsolutePath();
-        if (Files.isDirectory(current.resolve("DJG-v2"))) {
-            return current;
+        while (current != null) {
+            if (Files.isRegularFile(current.resolve("settings.gradle"))
+                    && Files.isRegularFile(current.resolve("build.gradle"))) {
+                return current;
+            }
+            current = current.getParent();
         }
-        return current.getParent();
+        throw new IllegalStateException("Could not locate the Gradle project root");
     }
 
     public static JsonElement parse(String json) {

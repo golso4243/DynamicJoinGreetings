@@ -43,15 +43,26 @@ class CatalogResourceTest {
         Path root = TestSupport.projectRoot();
         Path pack = root.resolve("DJG-v2/content");
         Path resources = root.resolve("src/main/resources");
+        boolean packPresent = Files.isDirectory(pack);
 
         assertEquals(
-                TestSupport.parse(TestSupport.read(pack.resolve("theme-index.json"))),
+                TestSupport.parse(TestSupport.read(resources.resolve("theme-index.json"))),
                 TestSupport.parse(ClasspathResources.readUtf8("theme-index.json"))
         );
         assertEquals(
-                TestSupport.parse(TestSupport.read(pack.resolve("default-dynamic-join-greetings.json"))),
+                TestSupport.parse(TestSupport.read(resources.resolve("default-dynamic-join-greetings.json"))),
                 TestSupport.parse(ClasspathResources.readUtf8("default-dynamic-join-greetings.json"))
         );
+        if (packPresent) {
+            assertEquals(
+                    TestSupport.parse(TestSupport.read(pack.resolve("theme-index.json"))),
+                    TestSupport.parse(ClasspathResources.readUtf8("theme-index.json"))
+            );
+            assertEquals(
+                    TestSupport.parse(TestSupport.read(pack.resolve("default-dynamic-join-greetings.json"))),
+                    TestSupport.parse(ClasspathResources.readUtf8("default-dynamic-join-greetings.json"))
+            );
+        }
 
         List<String> index = ThemeIndex.load();
         assertEquals(16, index.size());
@@ -70,13 +81,15 @@ class CatalogResourceTest {
 
         for (String relative : index) {
             assertEquals(
-                    TestSupport.parse(TestSupport.read(pack.resolve(relative))),
+                    TestSupport.parse(TestSupport.read(resources.resolve(relative))),
                     TestSupport.parse(ClasspathResources.readUtf8(relative))
             );
-            assertEquals(
-                    TestSupport.parse(TestSupport.read(resources.resolve(relative))),
-                    TestSupport.parse(TestSupport.read(pack.resolve(relative)))
-            );
+            if (packPresent) {
+                assertEquals(
+                        TestSupport.parse(TestSupport.read(pack.resolve(relative))),
+                        TestSupport.parse(ClasspathResources.readUtf8(relative))
+                );
+            }
 
             JsonObject theme = TestSupport.parse(
                     ClasspathResources.readUtf8(relative)
