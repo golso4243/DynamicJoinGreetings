@@ -2,6 +2,22 @@
 
 All notable changes to Dynamic Join Greetings are documented here.
 
+## [1.0.5+26.3] - 2026-12-24
+
+### Changed
+
+- Updated the mod for Minecraft 26.3.
+- Updated Fabric Loader, Fabric Loom, Gradle, and Fabric API for Minecraft 26.3.
+- Updated bundled Placeholder API to 3.2.0+26.3.
+- Existing-player import now scans `players/data` instead of `playerdata`.
+
+### Compatibility
+
+- Minecraft 26.3
+- Fabric Loader 0.20.1 or newer
+- Fabric API 0.170.0+26.3
+- Java 25
+
 ## [1.0.4+26.2] - 2026-09-09
 
 ### Fixed

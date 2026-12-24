@@ -124,7 +124,7 @@ public final class PlayerHistoryService {
 
             Set<UUID> existingPlayers =
                     findExistingPlayers(
-                            worldRoot.resolve("playerdata")
+                            server.getWorldPath(LevelResource.PLAYER_DATA_DIR)
                     );
 
             PlayerHistoryService service =
@@ -154,12 +154,12 @@ public final class PlayerHistoryService {
             try {
                 fallbackPlayers.addAll(
                         findExistingPlayers(
-                                worldRoot.resolve("playerdata")
+                                server.getWorldPath(LevelResource.PLAYER_DATA_DIR)
                         )
                 );
             } catch (IOException scanException) {
                 LOGGER.error(
-                        "Unable to scan existing Minecraft playerdata",
+                        "Unable to scan existing Minecraft player data",
                         scanException
                 );
             }
@@ -240,7 +240,7 @@ public final class PlayerHistoryService {
                             players.add(UUID.fromString(name));
                         } catch (IllegalArgumentException ignored) {
                             LOGGER.warn(
-                                    "Ignoring invalid playerdata filename: {}",
+                                    "Ignoring invalid player data filename: {}",
                                     name
                             );
                         }

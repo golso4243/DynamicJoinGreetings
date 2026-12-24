@@ -25,9 +25,9 @@ It supports separate greetings for first-time and returning players, weighted ra
 
 ## Requirements
 
-- Minecraft Java Edition 26.2
-- Fabric Loader 0.19.3 or newer
-- Fabric API 0.160.0 or newer for Minecraft 26.2
+- Minecraft Java Edition 26.3
+- Fabric Loader 0.20.1 or newer
+- Fabric API 0.170.0 or newer for Minecraft 26.3
 - Java 25
 
 Placeholder API is bundled inside the mod and does not need to be installed separately.
@@ -264,7 +264,7 @@ Player UUIDs are stored separately for each world:
 When the mod is first installed on an existing server, it scans:
 
 ```text
-<world>/playerdata
+<world>/players/data
 ```
 
 Existing player UUIDs are imported as returning players. This prevents established community members from receiving first-time greetings after the mod is installed.
